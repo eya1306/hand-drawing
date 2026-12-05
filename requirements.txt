@@ -1,0 +1,5 @@
+opencv-python>=4.8
+mediapipe>=0.10.14
+numpy
+pillow          # export all pages as one PDF
+pyvirtualcam    # optional: --virtual-cam (send the board to Zoom / Meet / Teams as a webcam)

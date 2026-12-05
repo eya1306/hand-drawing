@@ -1,0 +1,10 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Downloaded automatically on first run (~7.8 MB)
+hand_landmarker.task
+
+# Drawings saved from the app
+drawings/
